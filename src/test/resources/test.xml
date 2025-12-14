@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test name="Orangehrm">
+	   <classes>
+
+			<class name="testngdemo.Orangehrm1">
+				<methods>
+					<include name="Search"></include>
+				</methods>
+			</class>
+			
+			<class name="testngdemo.Orangehrm2">
+				<methods>
+					<include name="Reset"></include>
+				</methods>
+			</class>
+
+
+		</classes>
+	 </test> <!-- Test -->
+</suite> <!-- Suite -->
